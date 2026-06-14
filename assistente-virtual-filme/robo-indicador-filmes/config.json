@@ -1,0 +1,108 @@
+{
+    "saudacoes": [
+        {
+            "pergunta": ["olá", "oi", "olá!", "oi!", "hey", "e aí", "bom dia", "boa tarde", "boa noite", "ola"],
+            "resposta": "Olá! Sou o CineBot, seu assistente de indicação de filmes. Posso te recomendar filmes por gênero, te contar sobre diretores, atores e muito mais. Como posso te ajudar?"
+        },
+        {
+            "pergunta": ["tchau", "até mais", "até logo", "até", "adeus", "flw", "falou"],
+            "resposta": "Até mais! Espero ter ajudado com suas escolhas de filmes. Bons filmes!"
+        },
+        {
+            "pergunta": ["obrigada", "obrigado", "valeu", "thanks", "grato", "grata"],
+            "resposta": "De nada! Fico feliz em ajudar. Se quiser mais indicações é só perguntar!"
+        }
+    ],
+    "perguntas": [
+        {
+            "id": 1,
+            "variacoes": [
+                "qual filme de ação você recomenda?",
+                "me indica um filme de ação",
+                "quero assistir um filme de ação"
+            ],
+            "resposta": "Para ação, recomendo: Mad Max: Estrada da Fúria (2015), John Wick (2014) e Missão Impossível: Efeito Fallout (2018). São filmes intensos e muito bem avaliados!"
+        },
+        {
+            "id": 2,
+            "variacoes": [
+                "qual filme de terror você recomenda?",
+                "me indica um filme de terror",
+                "quero assistir um filme de terror"
+            ],
+            "resposta": "Para terror, recomendo: O Iluminado (1980), Hereditário (2018) e It: A Coisa (2017). Prepare-se para passar um sufoco!"
+        },
+        {
+            "id": 3,
+            "variacoes": [
+                "qual filme de comédia você recomenda?",
+                "me indica um filme de comédia",
+                "quero assistir um filme de comédia"
+            ],
+            "resposta": "Para comédia, recomendo: Superbad (2007), Todo Mundo em Pânico (2000) e Simplesmente Acontece (2015). Ótimas opções para dar boas risadas!"
+        },
+        {
+            "id": 4,
+            "variacoes": [
+                "qual filme de drama você recomenda?",
+                "me indica um filme de drama",
+                "quero assistir um filme de drama"
+            ],
+            "resposta": "Para drama, recomendo: O Poderoso Chefão (1972), À Espera de um Milagre (1999) e Clube da Luta (1999). Filmes marcantes que você não vai esquecer!"
+        },
+        {
+            "id": 5,
+            "variacoes": [
+                "qual filme de animação você recomenda?",
+                "me indica um filme de animação",
+                "quero assistir um filme de animação"
+            ],
+            "resposta": "Para animação, recomendo: Spirited Away: A Viagem de Chihiro (2001), Divertida Mente (2015) e Vivo (2021). São filmes encantadores para todas as idades!"
+        },
+        {
+            "id": 6,
+            "variacoes": [
+                "qual filme de ficção científica você recomenda?",
+                "me indica um filme de ficção científica",
+                "quero assistir um filme de ficção científica"
+            ],
+            "resposta": "Para ficção científica, recomendo: Interestelar (2014), Blade Runner 2049 (2017) e Ex Machina (2014). Filmes que vão expandir sua mente!"
+        },
+        {
+            "id": 7,
+            "variacoes": [
+                "qual é o melhor filme de todos os tempos?",
+                "qual o filme mais famoso?",
+                "qual filme todo mundo deveria assistir?"
+            ],
+            "resposta": "Uma escolha muito difícil! Mas filmes frequentemente citados como os melhores de todos os tempos são: O Poderoso Chefão (1972), Lista de Schindler (1993) e 2001: Uma Odisseia no Espaço (1968). Cada um é uma obra-prima em seu gênero!"
+        },
+        {
+            "id": 8,
+            "variacoes": [
+                "quais são os gêneros disponíveis?",
+                "quais gêneros você conhece?",
+                "que tipos de filme você recomenda?"
+            ],
+            "resposta": "Posso recomendar filmes dos seguintes gêneros: Ação, Terror, Comédia, Drama, Animação e Ficção Científica. Qual deles você prefere hoje?"
+        },
+        {
+            "id": 9,
+            "variacoes": [
+                "me indica um filme para assistir em família",
+                "qual filme é bom para ver com a família?",
+                "quero um filme para assistir com meus filhos"
+            ],
+            "resposta": "Para assistir em família, recomendo: Divertida Mente (2015), Vivo (2021) e Spirited Away: A Viagem de Chihiro (2001). São filmes divertidos e emocionantes para todas as idades!"
+        },
+        {
+            "id": 10,
+            "variacoes": [
+                "o que é um filme de ficção científica?",
+                "como definir ficção científica?",
+                "qual a definição de ficção científica?"
+            ],
+            "resposta": "Ficção científica é um gênero que explora temas como tecnologia futurista, viagens espaciais, inteligência artificial e outros mundos possíveis. Filmes como Interestelar e Blade Runner 2049 são ótimos exemplos do gênero!"
+        }
+    ]
+}
